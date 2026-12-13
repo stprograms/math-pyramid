@@ -35,3 +35,9 @@ uv run pytest tests/test_render.py::test_save_pdf_automatically_paginates -v
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+## Example
+The generated pyramids look similar to this:
+
+![Example math pyramid](doc/example_pyramid.svg)
