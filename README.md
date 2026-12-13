@@ -1,3 +1,4 @@
+[![Pytest](https://github.com/stprograms/math-pyramid/actions/workflows/pytest.yml/badge.svg)](https://github.com/stprograms/math-pyramid/actions/workflows/pytest.yml)
 # Math Pyramid Generator
 
 A command-line program that generates random math pyramid puzzles as SVG, PNG, or PDF files. Each block is the sum of the two blocks directly below it. A configurable percentage of blocks is randomly omitted, which can allow a puzzle to have multiple solutions.
