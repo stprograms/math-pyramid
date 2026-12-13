@@ -31,3 +31,7 @@ uv sync
 uv run pytest
 uv run pytest tests/test_render.py::test_save_pdf_automatically_paginates -v
 ```
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
