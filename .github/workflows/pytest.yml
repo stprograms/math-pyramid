@@ -2,6 +2,10 @@ name: Pytest
 
 on:
   push:
+    paths:
+      - "src/*"
+      - "test/*"
+      - "pyproject.toml"
 
 permissions:
   contents: read
